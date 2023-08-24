@@ -1,8 +1,8 @@
 This resource is meant to help players who are unsure what options they have to pressure or open up their opponent, and also give tools to defend against those options. 
 
-SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward. (This is related to a concept in Game Theory called Mixed Strategy Nash Equilibria)
+SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward. (This is related to a concept in Game Theory called [Mixed Strategy Nash Equilibrium](https://en.wikipedia.org/wiki/Nash_equilibrium))
 
-Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is +2 … +4 in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for many more options but those will not be mentioned here.
+Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is `+2 … +4` in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for many more options but those will not be mentioned here.
 
 ## Offensive Options
 ### Meaty throw
@@ -18,7 +18,8 @@ _**Description:**_ Timing a strike to connect before the defender’s fastest no
 ### Shimmy
 _**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
 It is usually better to confirm that the throw has whiffed before committing to the punish. You can crouch block immediately after walking back far enough in order to still block slow low attacks. Note that you may not be able to walk back in time to beat an immediate wake up throw from the opponent if you were: initially too close, didn’t have enough frame advantage, or the opponent has a far throw range.
-Coverage: Delay tech, Invincible reversals, Wake up throw
+
+_**Coverage:**_ Delay tech, Invincible reversals, Wake up throw
 
 ### Delayed Attack
 _**Description:**_ Timing a strike to hit late enough  
