@@ -1,5 +1,3 @@
-# Generic Offensive and Defensive Options
-
 This resource is meant to help players who are unsure what options they have to pressure or open up their opponent, and also give tools to defend against those options. 
 
 SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward. (This is related to a concept in Game Theory called Mixed Strategy Nash Equilibria)
