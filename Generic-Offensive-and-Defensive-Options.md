@@ -1,0 +1,41 @@
+# Generic Offensive and Defensive Options
+
+This resource is meant to help players who are unsure what options they have to pressure or open up their opponent, and also give tools to defend against those options. 
+
+SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward. (This is related to a concept in Game Theory called Mixed Strategy Nash Equilibria)
+
+Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is +2 … +4 in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for many more options but those will not be mentioned here.
+
+## Offensive Options
+### Meaty throw
+_**Description:**_ Timing a throw to connect before the defender’s fastest normal (4 frame jab) connects. Press throw when `+2 … +5` on a knockdowned opponent, or when `+2 … +4` on block/hit. Throwing too early or with too much frame advantage will make the throw whiff due to the defender’s initial throw invincibility. Throw too late and the opponent will hit you first.
+
+_**Coverage:**_ Throws are one of the only few options that beat a blocking or parrying opponent.
+
+### Meaty Strike (Meaty)
+_**Description:**_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab).
+
+`st.MP` 
+
+### Shimmy
+_**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
+It is usually better to confirm that the throw has whiffed before committing to the punish. You can crouch block immediately after walking back far enough in order to still block slow low attacks. Note that you may not be able to walk back in time to beat an immediate wake up throw from the opponent if you were: initially too close, didn’t have enough frame advantage, or the opponent has a far throw range.
+Coverage: Delay tech, Invincible reversals, Wake up throw
+
+### Delayed Attack
+_**Description:**_ Timing a strike to hit late enough  
+
+### Throw Bait
+_**Description:**_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
+
+`Backdash` Depending on how late the opponent techs, you can react and punish with st.HP. A useful option in the corner, allowing you to still anti-air a forward jump out of the corner.
+
+`LK Hazanshu` Punishable on block, but can hit crouch blocking opponents if they can’t react to the overhead. Punishable against jump back.
+Instant Air Legs(IAL). Perform LK Air Legs as close to the ground as possible after a forward or neutral jump. Whiffs crouching opponents and can be heavily punished.
+
+`MK/HK Hazanshu` Hops over and is punishable if the opponent crouch blocks midscreen, but is safe on block in the corner.   
+
+`f.HK`
+
+Delayed Light Attack
+Description: U
