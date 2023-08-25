@@ -31,14 +31,18 @@ _**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
 `Shimmy, parry ...` Advanced shimmy sequence. You can confirm or buffer a drive rush after the parry for high damage punishes.
 
 ### Delayed Attack
-_**Description:**_ Timing a strike to hit late enough  
+_**Description:**_ Timing a strike to hit late enough so the defender has already committed to a delayed action but early enough to connect before them. Aim for the strike to hit on frames 7-11 of the opponent's wakeup. Hard to cover all delayed timings because opponent can intentionally or unintentionally vary their delay timing. 
+
+_**Coverage:**_ Ideally all delayed defensive options. Ideally also covers backdash and jumping.
+
+`cr.HP` 
 
 ### Delayed Light Attack
 _**Description:**_ Block for at least 6 frames to bait DP's and then press jab. Will usually still lose to defender's own delay jab, but usually beats other delayed defence options (depends on how early/late opponent delays).
 
 _**Coverage:**_ Only option that covers both an invincible reversal and walk forward throw from defender.
 
-`Delayed st.LP, st.MP...` Most rewarding sequence on hit but has a gap on block. Committing to st.MP can be punished if opponent walks back enough. 
+`Delayed st.LP, st.MP...` Most rewarding sequence on hit but has a gap on block. Committing to st.MP can be punished if opponent moves back enough. 
 
 `Delayed cr.LK/cr.LP > cr.LP ...` Low commitment but also less rewarding.
 
