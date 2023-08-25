@@ -31,7 +31,7 @@ _**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
 `Shimmy, parry ...` Advanced shimmy sequence. You can confirm or buffer a drive rush after the parry for high damage punishes.
 
 ### Delayed Attack
-_**Description:**_ Timing a strike to hit late enough so the defender has already committed to a delayed action but early enough to connect before them. Aim for the strike to hit on frames 7-11 of the opponent's wakeup. Hard to cover all delayed timings because opponent can intentionally or unintentionally vary their delay timing. 
+_**Description:**_ Timing a strike to hit late enough so the defender has already committed to a delayed action but early enough to connect before them. Aim for the strike to hit on frames 7-11 of the opponent's wakeup. Hard to cover all delayed timings because opponent can intentionally or unintentionally vary their delay timing. You can manually delay the move you use to meaty with or auto time the delay with a slower move.
 
 _**Coverage:**_ Ideally all delayed defensive options. Ideally also covers backdash and jumping.
 
