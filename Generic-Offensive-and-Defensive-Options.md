@@ -10,10 +10,12 @@ _**Description:**_ Timing a throw to connect before the defender’s fastest nor
 
 _**Coverage:**_ Throws are one of the only few options that beat a blocking or parrying opponent.
 
+
 ### Meaty Strike (Meaty)
 _**Description:**_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab).
 
 `st.MP` 
+
 
 ### Shimmy
 _**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
@@ -21,8 +23,10 @@ It is usually better to confirm that the throw has whiffed before committing to 
 
 _**Coverage:**_ Delay tech, Invincible reversals, Wake up throw
 
+
 ### Delayed Attack
 _**Description:**_ Timing a strike to hit late enough  
+
 
 ### Throw Bait
 _**Description:**_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
@@ -37,7 +41,8 @@ _**Description:**_ Using a move with throw invincibility to punish a throw attem
 
 `f.HK` Punishable on block even if stance cancelled. Can't convert a hit if opponent delay techs very late. Only gains throw invincibility from frame 8, meaning it won't work in +2 situations. Many of these downsides can be mitigated if f.HK is done from a drive rush.
 
-Delayed Light Attack
+
+###Delayed Light Attack
 Description: U
 
 
