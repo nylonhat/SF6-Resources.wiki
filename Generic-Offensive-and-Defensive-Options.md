@@ -8,48 +8,48 @@ Below is a description of generic offensive and defensive options after knockdow
 ### Meaty throw
 _Description:_ Timing a throw to connect before the defender’s fastest normal (4 frame jab) connects. Press throw when `+2 … +5` on a knockdowned opponent, or when `+2 … +4` on block/hit. Throwing too early or with too much frame advantage will make the throw whiff due to the defender’s initial throw invincibility. Throw too late and the opponent will hit you first.
 
-_**Coverage:**_ Only option that covers both a blocking and parrying opponent.
+_Coverage:_ Only option that covers both a blocking and parrying opponent.
 
 
 ### Meaty Strike (Meaty)
-_**Description:**_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab).
+_Description:_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab).
 
-_**Coverage:**_ Beats virtually all of defender's options expect for block, parry and invincible reversals.
+_Coverage:_ Beats virtually all of defender's options expect for block, parry and invincible reversals.
 
 `st.MP` Chun's most versatile normal for pressure. 
 
 `cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
 
 ### Shimmy
-_**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
+_Description:_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
 It is usually better to confirm that the throw has whiffed before committing to the punish. You can crouch block immediately after walking back far enough in order to still block slow low attacks. Note that you may not be able to walk back in time to beat an immediate wake up throw from the opponent if you were: initially too close, didn’t have enough frame advantage, or the opponent has a far throw range.
 
-_**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally). Distance makes it easier to anti-air jumping opponents; especially in the corner.
+_Coverage:_ Delay tech, invincible reversals, wake up throw(ideally). Distance makes it easier to anti-air jumping opponents; especially in the corner.
 
 `Shimmy, cr.HP ...` Chun's standard shimmy sequence. On a punish you can get `cr.HP(PC) xx ss.MK ...`.
 
 `Shimmy, parry ...` Advanced shimmy sequence. You can confirm or buffer a drive rush after the parry for high damage punishes.
 
 ### Delayed Attack
-_**Description:**_ Timing a strike to hit late enough so the defender has already committed to a delayed action but early enough to connect before them. Aim for the strike to hit on frames 7-11 of the opponent's wakeup. Hard to cover all delayed timings because opponent can intentionally or unintentionally vary their delay timing. You can manually delay the move you use to meaty with or auto time the delay with a slower move.
+_Description:_ Timing a strike to hit late enough so the defender has already committed to a delayed action but early enough to connect before them. Aim for the strike to hit on frames 7-11 of the opponent's wakeup. Hard to cover all delayed timings because opponent can intentionally or unintentionally vary their delay timing. You can manually delay the move you use to meaty with or auto time the delay with a slower move.
 
-_**Coverage:**_ Ideally all delayed defensive options. Ideally also covers backdash and jumping.
+_Coverage:_ Ideally all delayed defensive options. Ideally also covers backdash and jumping.
 
 `cr.HP` Can cover - Delay tech, walk forward throw, delay jab(may be beat or trade), backdash, jumping(air reset but sometimes knocks down). Relatively safe on block: `cr.HP xx ss.LP xx MP FB`, and confirmable on hit: `cr.HP xx ss.HK ...`.
 
 ### Delayed Light Attack
-_**Description:**_ Block for at least 6 frames to bait DP's and then press jab. Will usually still lose to defender's own delay jab, but usually beats other delayed defence options (depends on how early/late opponent delays).
+_Description:_ Block for at least 6 frames to bait DP's and then press jab. Will usually still lose to defender's own delay jab, but usually beats other delayed defence options (depends on how early/late opponent delays).
 
-_**Coverage:**_ Only option that beats both an invincible reversal and walk forward throw from defender.
+_Coverage:_ Only option that beats both an invincible reversal and walk forward throw from defender.
 
 `Delayed st.LP, st.MP...` Most rewarding sequence on hit but has a gap on block. Committing to st.MP can be punished if opponent moves back enough. 
 
 `Delayed cr.LK/cr.LP > cr.LP ...` Low commitment but also less rewarding.
 
 ### Throw Bait
-_**Description:**_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
+_Description:_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
 
-_**Coverage:**_ Ideally all tech timings from defender.
+_Coverage:_ Ideally all tech timings from defender.
 
 `Backdash` Depending on how late the opponent techs, you can react and punish with st.HP. A useful option in the corner, allowing you to still anti-air a forward jump out of the corner.
 
@@ -63,9 +63,9 @@ _**Coverage:**_ Ideally all tech timings from defender.
 
 
 ### Offensive Delayed Throw
-_**Description:**_ Block for as long as possible then throw, while still being able to tech a wake up throw from defender. You can block for up to 13 frames of opponents wakeup before throwing. Useful on a cornered opponent, when you can't properly shimmy them. Vulnerable to a defender neutral jumping on wakeup.
+_Description:_ Block for as long as possible then throw, while still being able to tech a wake up throw from defender. You can block for up to 13 frames of opponents wakeup before throwing. Useful on a cornered opponent, when you can't properly shimmy them. Vulnerable to a defender neutral jumping on wakeup.
 
-_**Coverage:**_ Baits invincible reversals on cornered opponent while preventing them back throwing you into the corner. Will also cover backdash in the corner.
+_Coverage:_ Baits invincible reversals on cornered opponent while preventing them back throwing you into the corner. Will also cover backdash in the corner.
 
 ## Defensive Options
 ### Blocking
