@@ -35,7 +35,7 @@ _**Description:**_ Timing a strike to hit late enough so the defender has alread
 
 _**Coverage:**_ Ideally all delayed defensive options. Ideally also covers backdash and jumping.
 
-`cr.HP` 
+`cr.HP` Can cover - Delay tech, walk forward throw, delay jab(may be beat or trade), backdash, jumping(air reset but sometimes knocks down). Relatively safe on block: `cr.HP xx ss.LP xx MP FB`, and confirmable on hit: `cr.HP xx ss.HK ...`.
 
 ### Delayed Light Attack
 _**Description:**_ Block for at least 6 frames to bait DP's and then press jab. Will usually still lose to defender's own delay jab, but usually beats other delayed defence options (depends on how early/late opponent delays).
