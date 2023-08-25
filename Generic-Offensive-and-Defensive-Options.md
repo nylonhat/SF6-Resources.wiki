@@ -40,7 +40,7 @@ _**Coverage:**_ Ideally all delayed defensive options. Ideally also covers backd
 ### Delayed Light Attack
 _**Description:**_ Block for at least 6 frames to bait DP's and then press jab. Will usually still lose to defender's own delay jab, but usually beats other delayed defence options (depends on how early/late opponent delays).
 
-_**Coverage:**_ Only option that covers both an invincible reversal and walk forward throw from defender.
+_**Coverage:**_ Only option that beats both an invincible reversal and walk forward throw from defender.
 
 `Delayed st.LP, st.MP...` Most rewarding sequence on hit but has a gap on block. Committing to st.MP can be punished if opponent moves back enough. 
 
@@ -68,4 +68,67 @@ _**Description:**_ Block for as long as possible then throw, while still being a
 _**Coverage:**_ Baits invincible reversals on cornered opponent while preventing them back throwing you into the corner. Will also cover backdash in the corner.
 
 ## Defensive Options
+### Blocking
+_**Description:**_
 
+_**Coverage:**_ 
+
+
+### Parry
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Invincible reversal
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Delay Tech
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Walk forward throw
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Wake up throw
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Delay jab
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Backdash
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Jumping
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Wake up Low
+_**Description:**_
+
+_**Coverage:**_ 
+
+
+### Wake up jab
+_**Description:**_
+
+_**Coverage:**_ 
