@@ -18,6 +18,7 @@ _**Description:**_ Timing a strike to connect before the defender’s fastest no
 
 `cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
 
+_**Coverage:**_ Punishes virtually all of defender's options expect for block, parry and invincible reversals.
 
 ### Shimmy
 _**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
