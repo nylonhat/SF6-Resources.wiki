@@ -14,7 +14,9 @@ _**Coverage:**_ Throws are one of the only few options that beat a blocking or p
 ### Meaty Strike (Meaty)
 _**Description:**_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab).
 
-`st.MP` 
+`st.MP` Chun's most versatile normal for pressure. 
+
+`cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP.
 
 
 ### Shimmy
