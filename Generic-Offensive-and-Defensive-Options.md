@@ -14,11 +14,11 @@ _**Coverage:**_ Throws are one of the only few options that beat a blocking or p
 ### Meaty Strike (Meaty)
 _**Description:**_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab).
 
+_**Coverage:**_ Punishes virtually all of defender's options expect for block, parry and invincible reversals.
+
 `st.MP` Chun's most versatile normal for pressure. 
 
 `cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
-
-_**Coverage:**_ Punishes virtually all of defender's options expect for block, parry and invincible reversals.
 
 ### Shimmy
 _**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
@@ -33,6 +33,10 @@ _**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
 ### Delayed Attack
 _**Description:**_ Timing a strike to hit late enough  
 
+### Delayed Light Attack
+_**Description:**_ U
+
+_**Coverage:**_ Only option that covers both an invincible reversal and walk forward throw from defender.
 
 ### Throw Bait
 _**Description:**_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
@@ -49,9 +53,6 @@ _**Coverage:**_ Ideally all tech timings from defender.
 
 `f.HK` Punishable on block even if stance cancelled. Can't convert a hit if opponent delay techs very late. Only gains throw invincibility from frame 8, meaning it won't work in +2 situations. Many of these downsides can be mitigated if f.HK is done from a drive rush.
 
-
-### Delayed Light Attack
-Description: U
 
 
 | First Header  | Second Header |
