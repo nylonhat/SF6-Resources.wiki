@@ -73,10 +73,15 @@ _Coverage:_ Baits invincible reversals on cornered opponent while preventing the
 
 ## Defensive Options
 ### Blocking
-_Description:_ Hold down back to block all strikes except overheads. Hold back to block all strikes except lows. Blocking still loses to throws, including command grabs. Blocking is non-committal, allowing you to focus on reacting: Anti-air a neutral jump, drive impact attackers drive impact and  
-blocking overheads. In SF6, blocking does have a slight extra downside in that you lose drive gauge meter. Block too much and you limit your resources for invincible reversals, drive reversal; eventually going into burnout.
+_Description:_ Hold down back to block all strikes except overheads. Hold back to block all strikes except lows. Blocking still loses to throws, including command grabs. Blocking is non-committal, allowing you to focus on reacting: Anti-air a neutral jump, drive impact attackers drive impact and blocking overheads. In SF6, blocking does have a slight extra downside in that you lose drive gauge meter. Block too much and you limit your resources for invincible reversals, drive reversal; eventually going into burnout.
 
-_Coverage:_ 
+`Crouch vs Back Block` In general crouch blocking is safer and allows Chun to maintain down charge. However, back blocking defends against meaty overhead setups and allows you to walk back out of delayed offense. 
+
+`Blocking Drive Impact` 
+
+`Burnout` When in burnout 
+
+_Coverage:_ Everything except throws and true high/low mixups.
 
 
 ### Parry
