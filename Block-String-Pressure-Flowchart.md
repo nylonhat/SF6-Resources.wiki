@@ -3,7 +3,7 @@ flowchart LR;
   stmp[st.MP] --> |hit| crmpcombo[cr.MP xx MK SBK];
   stmp[st.MP] --> |counter hit| bhp[b.HP xx ss.LK xx MK SBK];
   stmp --> blocked[blocked] --> |frame trap| stlp[st.LP];
-  crlk[cr.LK > cr.LP] --> |hit| stlpcombo[st.LP xx LK SBK];
+  crlk[cr.LK > cr.LP >] --> |hit| stlpcombo[st.LP xx LK SBK];
   crlk--> blocked;
   stlp --> |frame trap| odlegs[OD Legs];
   odlegs --> |counter hit| lkcombo[st.LK xx LK SBK];
