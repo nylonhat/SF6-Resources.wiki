@@ -1,6 +1,6 @@
 This resource is meant to help players who are unsure what options they have to pressure or open up their opponent after a knockdown, and also give tools to defend against those options. 
 
-SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward. (This is related to a concept in Game Theory called [Mixed Strategy Nash Equilibrium](https://en.wikipedia.org/wiki/Nash_equilibrium)) [<sup>1</sup>](dd)
+SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward [<sup>1</sup>](#references).
 
 Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is `+2 … +4` in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for many more options but those will not be mentioned here.
 
@@ -30,7 +30,7 @@ _Coverage:_ Delay tech, invincible reversals, wake up throw(ideally). Distance m
 
 `Shimmy, cr.HP ...` Chun's standard shimmy sequence. On a punish you can get `cr.HP(PC) xx ss.MK ...`.
 
-`Shimmy, parry ...` Advanced shimmy sequence. You can confirm or buffer a drive rush after the parry for high damage punishes.
+`Shimmy, parry ...` Advanced shimmy sequence. You can confirm or buffer a drive rush after the parry for high damage punishes. [<sup>2</sup>](#references)
 
 ### Delayed Attack
 _Description:_ Timing a strike to hit late enough so the defender has already committed to a delayed action but early enough to connect before them. Aim for the strike to hit on frames 7-11 of the opponent's wakeup. Hard to cover all delayed timings because opponent can intentionally or unintentionally vary their delay timing. You can manually delay the move you use to meaty with or auto time the delay with a slower move.
@@ -134,3 +134,9 @@ _**Coverage:**_
 _Description:_
 
 _Coverage:_ 
+
+
+## References
+[<sup>1</sup>](#) This is related to a concept in Game Theory called [Mixed Strategy Nash Equilibrium](https://en.wikipedia.org/wiki/Nash_equilibrium)
+
+[<sup>2</sup>](#shimmy) Parry after shimmy from [Sabo(4quanCH) Twitter](https://twitter.com/4qanCH/status/1693093306807603206?t=o--liHGPWOnULS4mbQ35Eg&s=19)
