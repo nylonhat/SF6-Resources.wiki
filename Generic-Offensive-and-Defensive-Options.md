@@ -29,12 +29,13 @@ _**Description:**_ Using a move with throw invincibility to punish a throw attem
 
 `Backdash` Depending on how late the opponent techs, you can react and punish with st.HP. A useful option in the corner, allowing you to still anti-air a forward jump out of the corner.
 
-`LK Hazanshu` Punishable on block, but can hit crouch blocking opponents if they can’t react to the overhead. Punishable against jump back.
-Instant Air Legs(IAL). Perform LK Air Legs as close to the ground as possible after a forward or neutral jump. Whiffs crouching opponents and can be heavily punished.
+`LK Hazanshu` Punishable on block, but can hit crouch blocking opponents if they can’t react to the overhead. Covers backdash but is punishable against opponent jumping back.
+
+`Instant Air Legs(IAL)` Perform LK Air Legs as close to the ground as possible after a forward or neutral jump. Whiffs on crouching opponents and can be heavily punished.
 
 `MK/HK Hazanshu` Hops over and is punishable if the opponent crouch blocks midscreen, but is safe on block in the corner.   
 
-`f.HK`
+`f.HK` Punishable on block even if stance cancelled. Can't convert a hit if opponent delay techs very late. Only gains throw invincibility from frame 8, meaning it won't work in +2 situations. Many of these downsides can be mitigated if f.HK is done from a drive rush.
 
 Delayed Light Attack
 Description: U
