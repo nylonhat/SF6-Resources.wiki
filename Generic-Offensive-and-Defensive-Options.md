@@ -91,6 +91,8 @@ _Description:_ Parrying is very similar to simply blocking, with some notable di
 
 `Throw damage:` 
 
+`High/Low mixup:`
+
 `Push Back:`
 
 `Perfect Parry:`
