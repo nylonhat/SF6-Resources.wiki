@@ -27,7 +27,7 @@ _**Description:**_ Timing a strike to hit late enough
 ### Throw Bait
 _**Description:**_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
 
-`Backdash` Depending on how late the opponent techs, you can react and punish with st.HP. A useful option in the corner, allowing you to still anti-air a forward jump out of the corner.
+```Backdash``` Depending on how late the opponent techs, you can react and punish with st.HP. A useful option in the corner, allowing you to still anti-air a forward jump out of the corner.
 
 `LK Hazanshu` Punishable on block, but can hit crouch blocking opponents if they can’t react to the overhead. Covers backdash but is punishable against opponent jumping back.
 
