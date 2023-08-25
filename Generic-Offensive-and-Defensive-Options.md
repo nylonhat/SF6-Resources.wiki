@@ -1,8 +1,8 @@
 This resource is meant to help players who are unsure what options they have to pressure or open up their opponent after a knockdown, and also give tools to defend against those options. 
 
-SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward[^1].
+SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward [^1].
 
-[^1]:This is related to a concept in Game Theory called [Mixed Strategy Nash Equilibrium](https://en.wikipedia.org/wiki/Nash_equilibrium)
+[^1]:dsfsdf
 
 Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is `+2 … +4` in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for many more options but those will not be mentioned here.
 
