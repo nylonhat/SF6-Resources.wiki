@@ -24,7 +24,7 @@ _**Coverage:**_ Punishes virtually all of defender's options expect for block, p
 _**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
 It is usually better to confirm that the throw has whiffed before committing to the punish. You can crouch block immediately after walking back far enough in order to still block slow low attacks. Note that you may not be able to walk back in time to beat an immediate wake up throw from the opponent if you were: initially too close, didn’t have enough frame advantage, or the opponent has a far throw range.
 
-_**Coverage:**_ Delay tech, Invincible reversals, Wake up throw
+_**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
 
 
 ### Delayed Attack
@@ -33,6 +33,8 @@ _**Description:**_ Timing a strike to hit late enough
 
 ### Throw Bait
 _**Description:**_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
+
+_**Coverage:**_ Ideally all tech timings from defender.
 
 `Backdash` Depending on how late the opponent techs, you can react and punish with st.HP. A useful option in the corner, allowing you to still anti-air a forward jump out of the corner.
 
