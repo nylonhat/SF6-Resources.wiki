@@ -71,57 +71,57 @@ _Coverage:_ Baits invincible reversals on cornered opponent while preventing the
 
 ## Defensive Options
 ### Blocking
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Parry
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Invincible reversal
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Delay Tech
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Walk forward throw
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Wake up throw
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Delay jab
 _**Description:**_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Backdash
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Jumping
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Wake up Low
@@ -131,6 +131,6 @@ _**Coverage:**_
 
 
 ### Wake up jab
-_**Description:**_
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
