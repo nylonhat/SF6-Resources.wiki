@@ -9,7 +9,7 @@ Below is a description of generic offensive and defensive options after knockdow
 _**Description:**_ Timing a throw to connect before the defender’s fastest normal (4 frame jab) connects. Press throw when `+2 … +5` on a knockdowned opponent, or when `+2 … +4` on block/hit. Throwing too early or with too much frame advantage will make the throw whiff due to the defender’s initial throw invincibility. Throw too late and the opponent will hit you first.
 
 _**Coverage:**_ Throws are one of the only few options that beat a blocking or parrying opponent.
-
+<br />
 
 ### Meaty Strike (Meaty)
 _**Description:**_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab).
