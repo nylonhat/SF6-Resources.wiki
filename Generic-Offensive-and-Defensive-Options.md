@@ -75,17 +75,25 @@ _Coverage:_ Baits invincible reversals on cornered opponent while preventing the
 ### Blocking
 _Description:_ Hold down back to block all strikes except overheads. Hold back to block all strikes except lows. Blocking still loses to throws, including command grabs. Blocking is non-committal, allowing you to focus on reacting: Anti-air a neutral jump, drive impact attackers drive impact and blocking overheads. In SF6, blocking does have a slight extra downside in that you lose drive gauge meter. Block too much and you limit your resources for invincible reversals, drive reversal; eventually going into burnout.
 
+_Coverage:_ Almost everything except throws and true high/low mixups.
+
 `Crouch vs Back Block` In general crouch blocking is safer and allows Chun to maintain down charge. However, back blocking defends against meaty overhead setups and allows you to walk back out of delayed offense. 
 
-`Blocking Drive Impact` 
+`Drive Impact` Blocking DI near the corner will lead to a wall splat or stun combo for you opponent. It is very important to react and punish with your own DI. 
 
-`Burnout` When in burnout 
-
-_Coverage:_ Everything except throws and true high/low mixups.
+`Burnout` When in burnout you can die due to chip damage from specials and supers. In a checkmate situation, you may be forced to block and make your opponent spend meter to kill you. 
 
 
-### Parry
-_Description:_
+### Wake up Parry
+_Description:_ Parrying is very similar to simply blocking, with some notable differences.
+
+`Drive Gauge:` 
+
+`Throw damage:` 
+
+`Push Back:`
+
+`Perfect Parry:`
 
 _Coverage:_ 
 
