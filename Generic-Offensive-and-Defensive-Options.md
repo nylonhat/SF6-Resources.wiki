@@ -63,6 +63,8 @@ _Coverage:_ Ideally all tech timings from defender.
 
 `f.HK` Punishable on block even if stance cancelled. Can't convert a hit if opponent delay techs very late. Only gains throw invincibility from frame 8, meaning it won't work in +2 situations. Many of these downsides can be mitigated if f.HK is done from a drive rush.
 
+`Neutral jump` Chun has a slightly floaty jump, meaning you will only punish an opponent delay teching very late. 
+
 
 ### Offensive Delayed Throw
 _Description:_ Block for as long as possible then throw, while still being able to tech a wake up throw from defender. You can block for up to 13 frames of opponents wakeup before throwing. Useful on a cornered opponent, when you can't properly shimmy them. Vulnerable to a defender neutral jumping on wakeup.
@@ -71,7 +73,8 @@ _Coverage:_ Baits invincible reversals on cornered opponent while preventing the
 
 ## Defensive Options
 ### Blocking
-_Description:_
+_Description:_ Hold down back to block all strikes except overheads. Hold back to block all strikes except lows. Blocking still loses to throws, including command grabs. Blocking is non-committal, allowing you to focus on reacting: Anti-air a neutral jump, drive impact attackers drive impact and  
+blocking overheads. In SF6, blocking does have a slight extra downside in that you lose drive gauge meter. Block too much and you limit your resources for invincible reversals, drive reversal; eventually going into burnout.
 
 _Coverage:_ 
 
