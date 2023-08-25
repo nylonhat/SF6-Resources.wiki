@@ -24,7 +24,7 @@ _**Coverage:**_ Beats virtually all of defender's options expect for block, parr
 _**Description:**_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
 It is usually better to confirm that the throw has whiffed before committing to the punish. You can crouch block immediately after walking back far enough in order to still block slow low attacks. Note that you may not be able to walk back in time to beat an immediate wake up throw from the opponent if you were: initially too close, didn’t have enough frame advantage, or the opponent has a far throw range.
 
-_**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
+_**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally). Distance makes it easier to anti-air jumping opponents; especially in the corner.
 
 `Shimmy, cr.HP ...` Chun's standard shimmy sequence. On a punish you can get `cr.HP(PC) xx ss.MK ...`.
 
@@ -62,6 +62,10 @@ _**Coverage:**_ Ideally all tech timings from defender.
 `f.HK` Punishable on block even if stance cancelled. Can't convert a hit if opponent delay techs very late. Only gains throw invincibility from frame 8, meaning it won't work in +2 situations. Many of these downsides can be mitigated if f.HK is done from a drive rush.
 
 
+### Offensive Delayed Throw
+_**Description:**_ Block for as long as possible then throw, while still being able to tech a wake up throw from defender. You can block for up to 13 frames of opponents wakeup before throwing. Useful on a cornered opponent, when you can't properly shimmy them. Vulnerable to defender neutral jumping on wakeup.
+
+_**Coverage:**_ Baits invincible reversals on cornered opponent while preventing them back throwing you into the corner. Will also cover backdash in the corner.
 
 | First Header  | Second Header |
 | ------------- | ------------- |
