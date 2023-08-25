@@ -26,6 +26,9 @@ It is usually better to confirm that the throw has whiffed before committing to 
 
 _**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
 
+`Shimmy, cr.HP ...`
+
+`Shimmy, parry ...`
 
 ### Delayed Attack
 _**Description:**_ Timing a strike to hit late enough  
