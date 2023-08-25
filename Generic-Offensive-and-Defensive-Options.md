@@ -26,9 +26,9 @@ It is usually better to confirm that the throw has whiffed before committing to 
 
 _**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
 
-`Shimmy, cr.HP ...`
+`Shimmy, cr.HP ...` Chun's standard shimmy sequence. On a punish you can get `cr.HP(PC) xx ss.MK ...`.
 
-`Shimmy, parry ...`
+`Shimmy, parry ...` Advanced shimmy sequence. You can confirm or buffer a drive rush after the parry for high damage punishes.
 
 ### Delayed Attack
 _**Description:**_ Timing a strike to hit late enough  
