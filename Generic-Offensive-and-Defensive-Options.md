@@ -34,9 +34,13 @@ _**Coverage:**_ Delay tech, invincible reversals, wake up throw(ideally).
 _**Description:**_ Timing a strike to hit late enough  
 
 ### Delayed Light Attack
-_**Description:**_ U
+_**Description:**_ Block for at least 6 frames to bait DP's and then press jab. Will usually still lose to defender's own delay jab, but usually beats other delayed defence options (depends on how early/late opponent delays).
 
 _**Coverage:**_ Only option that covers both an invincible reversal and walk forward throw from defender.
+
+`Delayed st.LP, st.MP...` Most rewarding sequence on hit but has a gap on block. Committing to st.MP can be punished if opponent walks back enough. 
+
+`Delayed cr.LK/cr.LP > cr.LP ...` Low commitment but also less rewarding.
 
 ### Throw Bait
 _**Description:**_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
