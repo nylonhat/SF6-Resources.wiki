@@ -42,7 +42,7 @@ _**Description:**_ Using a move with throw invincibility to punish a throw attem
 `f.HK` Punishable on block even if stance cancelled. Can't convert a hit if opponent delay techs very late. Only gains throw invincibility from frame 8, meaning it won't work in +2 situations. Many of these downsides can be mitigated if f.HK is done from a drive rush.
 
 
-###Delayed Light Attack
+### Delayed Light Attack
 Description: U
 
 
