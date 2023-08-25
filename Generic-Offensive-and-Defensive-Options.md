@@ -20,6 +20,8 @@ _Coverage:_ Beats virtually all of defender's options expect for block, parry an
 
 `cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
 
+Your offence is not necessarily over if your meaty is blocked. [[For more]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
+
 ### Shimmy
 _Description:_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
 It is usually better to confirm that the throw has whiffed before committing to the punish. You can crouch block immediately after walking back far enough in order to still block slow low attacks. Note that you may not be able to walk back in time to beat an immediate wake up throw from the opponent if you were: initially too close, didn’t have enough frame advantage, or the opponent has a far throw range.
