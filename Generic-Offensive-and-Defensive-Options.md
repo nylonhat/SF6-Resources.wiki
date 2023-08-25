@@ -63,11 +63,9 @@ _**Coverage:**_ Ideally all tech timings from defender.
 
 
 ### Offensive Delayed Throw
-_**Description:**_ Block for as long as possible then throw, while still being able to tech a wake up throw from defender. You can block for up to 13 frames of opponents wakeup before throwing. Useful on a cornered opponent, when you can't properly shimmy them. Vulnerable to defender neutral jumping on wakeup.
+_**Description:**_ Block for as long as possible then throw, while still being able to tech a wake up throw from defender. You can block for up to 13 frames of opponents wakeup before throwing. Useful on a cornered opponent, when you can't properly shimmy them. Vulnerable to a defender neutral jumping on wakeup.
 
 _**Coverage:**_ Baits invincible reversals on cornered opponent while preventing them back throwing you into the corner. Will also cover backdash in the corner.
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+## Defensive Options
+
