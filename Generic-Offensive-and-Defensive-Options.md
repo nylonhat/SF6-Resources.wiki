@@ -16,7 +16,7 @@ _**Description:**_ Timing a strike to connect before the defender’s fastest no
 
 `st.MP` Chun's most versatile normal for pressure. 
 
-`cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP.
+`cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
 
 
 ### Shimmy
