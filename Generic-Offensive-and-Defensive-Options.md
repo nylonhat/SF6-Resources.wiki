@@ -5,8 +5,7 @@ SF6, like Rock Paper Scissors, are games where no one option strictly beats all 
 Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is `+2 … +4` in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for many more options but those will not be mentioned here.
 
 ## Offensive Options
-Meaty throw
------------
+### Meaty throw
 _**Description:**_ Timing a throw to connect before the defender’s fastest normal (4 frame jab) connects. Press throw when `+2 … +5` on a knockdowned opponent, or when `+2 … +4` on block/hit. Throwing too early or with too much frame advantage will make the throw whiff due to the defender’s initial throw invincibility. Throw too late and the opponent will hit you first.
 
 _**Coverage:**_ Throws are one of the only few options that beat a blocking or parrying opponent.
