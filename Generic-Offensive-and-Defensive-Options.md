@@ -178,4 +178,4 @@ _Coverage:_
 ## References
 [<sup>1</sup>](#) This is related to a concept in Game Theory called [Mixed Strategy Nash Equilibrium](https://en.wikipedia.org/wiki/Nash_equilibrium)
 
-[<sup>2</sup>](#shimmy) Parry after shimmy from [Sabo(4quanCH) Twitter](https://twitter.com/4qanCH/status/1693093306807603206?t=o--liHGPWOnULS4mbQ35Eg&s=19)
+[<sup>2</sup>](#shimmy) Advanced shimmy from [Sabo(4quanCH) Twitter](https://twitter.com/4qanCH/status/1693093306807603206?t=o--liHGPWOnULS4mbQ35Eg&s=19)
