@@ -152,7 +152,7 @@ _Description:_ Using a move with at least frame 2 throw invincibility to heavily
 
 _Coverage:_ 
 
-`Wake up Instant LK Air Legs(IAL)` Chun is very blessed to have throw counter that leads to a full combo: `LK IAL(PC), st.LP, st.MP, cr.MP ...`. It is important to note that IAL is punishable on crouching opponents. If the attacker doesn't crouch block after their shimmy, IAL becomes a much safer option.  
+`Instant LK Air Legs(IAL)` Chun is very blessed to have a throw counter that leads to a full combo: `LK IAL(PC), st.LP, st.MP, cr.MP ...`. It is important to note that IAL is punishable on crouching opponents. If the attacker doesn't crouch block after their shimmy, IAL becomes a much safer option.  
 
 
 ### Jumping
@@ -178,9 +178,9 @@ _Coverage:_ A high risk/ high reward option to beat shimmy and delayed strikes. 
 
 
 ### Wake up Jab
-_Description:_
+_Description:_ Press your fastest normal (4 frame jab). Normally if the attacker can truly threaten a meaty throw, wake up jab is very risky and covers very few options. However, it is very important to challenge fake oki: when the attacker's setup isn't actually at least +2. Also note, even when the opponent is +1, a 4 frame jab will beat a throw from the attacker. This means that instead of trying to tech the throw, you can challenge it with a jab instead. 
 
-_Coverage:_ 
+_Coverage:_ Challenging fake oki.
 
 
 ## References
