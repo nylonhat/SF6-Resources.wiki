@@ -14,6 +14,6 @@ flowchart LR;
   blocked --> |gap| crmp[cr.MP] --> spacetrap[space trap];
   crmp --> dr[xx drive rush cancel <br/> take another turn];
   crmp --> |cr.LP counter hit <br/> confirm| mksbk[MK SBK];
-  
+  crmp --> |if charged| exfb[OD FB];
   blocked --> |gap| walk[walk up <br/> /take another turn];
 ```
