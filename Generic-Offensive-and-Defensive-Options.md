@@ -8,6 +8,10 @@ Below is a description of generic offensive and defensive options after knockdow
 ### Meaty throw
 _Description:_ Timing a throw to connect before the defender’s fastest normal (4 frame jab) connects. Press throw when `+2 … +5` on a knockdowned opponent, or when `+2 … +4` on block/hit. Throwing too early or with too much frame advantage will make the throw whiff due to the defender’s initial throw invincibility. Throw too late and the opponent will hit you first.
 
+`vs Parry:` Throws deal more damage on a parrying opponent(2040 dmg vs normal 1200 dmg).
+
+`Forward vs Back Throw:`
+
 _Coverage:_ Only option that covers both a blocking and parrying opponent.
 
 
