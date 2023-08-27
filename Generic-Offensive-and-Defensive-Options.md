@@ -148,29 +148,33 @@ _Coverage:_ A tight delay jab can beat slower delayed offence and cover a meaty 
 
 
 ### Throw counter
-_Description:_
+_Description:_ Using a move with at least frame 2 throw invincibility to heavily punish a meaty throw. Normally a meaty throw is a very low risk option for the attacker, however having a damaging throw counter can change the risk reward so that you can block more on defence.
 
 _Coverage:_ 
 
-`Instant LK Air Legs`
+`Wake up Instant LK Air Legs(IAL)` Chun is very blessed to have throw counter that leads to a full combo: `LK IAL(PC), st.LP, st.MP, cr.MP ...`. It is important to note that IAL is punishable on crouching opponents. If the attacker doesn't crouch block after their shimmy, IAL becomes a much safer option.  
 
 
 ### Jumping
-_Description:_
+_Description:_ Jumping grants you throw invincibility to allow escaping a meaty throw. Jump backwards when midscreen and jump forward to get out of the corner. Even if your jump out is anti-aired, it is usually still worth it to get out of the corner. Jumping out generally also escapes delayed offensive options. Neutral jumping on defence is a strong option against command grabs; allowing for a high damage punish.
 
-_Coverage:_ 
+_Coverage:_ Evades meaty throw and most delayed attacks. Option to punish command grabs.
 
 
 ### Backdash
-_Description:_
+_Description:_ Backdash grants you throw invincibility to allow escaping a meaty throw. In the corner against a meaty throw, a backdash will at least flip the situation; allowing you to become the attacker. If you have a fast backdash and the opponent's meaty throw isn't done early enough, you can actually get a punish. In SF6, backdash doesn't but you airborne, meaning the attacker can get better grounded punishes on you. Backdash is a good option against command grabs, since they can't be teched and have much more recovery.
 
-_Coverage:_ 
+_Coverage:_ Evades meaty throw and delayed light attacks midscreen. May punish meaty throw when cornered. Option to punish command grabs.
+
+`Chun Li's backdash` is slower than most characters; you won't get a guaranteed punish when escaping a throw in the corner.  
 
 
 ### Wake up Low
-_Description:_
+_Description:_ Wake up with a fast, long range low attack; 6-8F startup. It needs to be fast in order to catch a shimmy before the attacker blocks. The timing may also beat an offensive delayed strike. 
 
-_Coverage:_ 
+_Coverage:_ A high risk/ high reward option to beat shimmy and delayed strikes. Other options generally cover the same things with less risk.
+
+`cr.MK xx DRC ...` Confirmable low attack option.
 
 
 ### Wake up Jab
