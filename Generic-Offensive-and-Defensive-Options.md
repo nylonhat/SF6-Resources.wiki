@@ -138,10 +138,17 @@ _Coverage:_
 
 
 ### Delay jab
-_**Description:**_
+_Description:_
 
 _Coverage:_ 
 
+
+### Throw counter
+_Description:_
+
+_Coverage:_ 
+
+`Instant LK Air Legs`
 
 ### Backdash
 _Description:_
@@ -155,10 +162,10 @@ _Description:_
 _Coverage:_ 
 
 
-### Wake up Low
-_**Description:**_
+### Wake up low
+_Description:_
 
-_**Coverage:**_ 
+_Coverage:_ 
 
 
 ### Wake up jab
