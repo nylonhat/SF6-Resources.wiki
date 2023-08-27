@@ -91,29 +91,38 @@ _Coverage:_ Almost everything except throws and true high/low mixups.
 ### Wake up Parry
 _Description:_ Parrying is very similar to simply blocking, with some notable differences.
 
-`Drive Gauge:` 
+`Drive Gauge:` Costs 1/2 bar to initially use but you gain 1 bar back for every attack parried (1/2 bar for projectiles). You can gain a lot of drive gauge back on attackers who autopilot their block strings. Of note, you gain more drive gauge back against a sequence of attacks if you hold parry, instead of tapping it for each strike; due to the initial cost. 
 
-`Throw damage:` 
+`Throw damage:` You are considered in a punish counter state when thrown and take significantly more damage (2040 vs 1200 dmg). Unlike when blocking, you now have taken more damage and wasted some drive gauge. 
 
-`High/Low mixup:`
+`High/Low mixup:` Unlike blocking, parry can cover both high and low attacks. Very important for defending against true high/low setups.
 
-`Push Back:`
+`Push Back:` Parrying an attack splits to pushback evenly between you and the attacker; instead of just pushing you back. Although  this doesn't change the relative spacing between players, it does allows you to maintain more screen space and get pushed to the corner more slowly.
 
-`Perfect Parry:`
+`Perfect Parry:` Timing a parry(button press) within 2 frames of a strike connecting will lead to a perfect parry; allowing for a punish when you would otherwise not. The punish you can get varies with the move you perfect parried. You can try to press parry exactly on the 1st frame of you wakeup 
+to perfect parry the attackers meaty strike, but your success is heavily influenced by the opponent's timing.
 
-_Coverage:_ 
+_Coverage:_ Similar to blocking. Additionally covers high/low mixups and potentially punishes meaty strikes. 
 
 
 ### Invincible reversal
-_Description:_
+_Description:_ Moves that are invincible to at least throws and strikes from frame 1. They can be baited and heavily punished if the attacker does not commit to pressuring immediately. The treat of an invincible reversal leads to the attacker delaying their offense; in turn allowing you more options to use on defence. Hence it is important to show that you are willing to occasionally choose this option. Invincible reversals always cost some type of resource and may not always be available to use.
 
-_Coverage:_ 
+_Coverage:_ The only way to punish both a meaty throw and meaty strike.
+
+`OD Tensho`
+
+`SA1` 
+
+`SA2`
+
+`SA3/CA`
 
 
 ### Delay Tech
 _Description:_
 
-_Coverage:_ 
+_Coverage:_ Defends against both a meaty throw and meaty strike.
 
 
 ### Walk forward throw
