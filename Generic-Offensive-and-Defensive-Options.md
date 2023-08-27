@@ -125,19 +125,19 @@ _Description:_
 _Coverage:_ Defends against both a meaty throw and meaty strike.
 
 
-### Walk forward throw
+### Walk forward Throw
 _Description:_
 
 _Coverage:_ 
 
 
-### Wake up throw
+### Wake up Throw
 _Description:_
 
 _Coverage:_ 
 
 
-### Delay jab
+### Delay Jab
 _Description:_
 
 _Coverage:_ 
@@ -150,11 +150,6 @@ _Coverage:_
 
 `Instant LK Air Legs`
 
-### Backdash
-_Description:_
-
-_Coverage:_ 
-
 
 ### Jumping
 _Description:_
@@ -162,13 +157,19 @@ _Description:_
 _Coverage:_ 
 
 
-### Wake up low
+### Backdash
 _Description:_
 
 _Coverage:_ 
 
 
-### Wake up jab
+### Wake up Low
+_Description:_
+
+_Coverage:_ 
+
+
+### Wake up Jab
 _Description:_
 
 _Coverage:_ 
