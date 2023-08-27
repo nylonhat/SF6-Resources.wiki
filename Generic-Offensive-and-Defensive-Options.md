@@ -120,9 +120,9 @@ _Coverage:_ The only way to punish both a meaty throw and meaty strike.
 
 
 ### Delay Tech
-_Description:_
+_Description:_ Block for 4-10 frames of your wakeup, then press throw. If you block a strike, you'll enter block stun and your throw won't come out. If the attacker meaty throws you, you will still tech the throw in time. If no strike is blocked, you will be committed to the throw; potentially being punished.  You can vary how long you block for 
 
-_Coverage:_ Defends against both a meaty throw and meaty strike.
+_Coverage:_ Delay Tech generally covers fewer options than an invincible reversal would but it doesn't require resources. Defends against both a meaty throw and meaty strike. Useful if you don't have access to an invincible reversal.
 
 
 ### Walk forward Throw
