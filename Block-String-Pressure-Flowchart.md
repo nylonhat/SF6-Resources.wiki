@@ -12,8 +12,8 @@ flowchart LR;
   crmk --> hpfb[HP FB];
   crmk --> dr[xx drive rush <br/> take another turn]
   blocked --> |gap| crmp[cr.MP] --> spacetrap[space trap];
-  crmp --> dr[xx drive rush cancel <br/> take another turn]
+  crmp --> dr[xx drive rush cancel <br/> take another turn];
   crmp --> |cr.LP counter hit <br/> confirm| mksbk[MK SBK];
-  crmp--> |if charge|exfb[OD FB] --> |hit|[SA3];
-  blocked --> |gap| walk[walk up <br/> /take another turn]
+  
+  blocked --> |gap| walk[walk up <br/> /take another turn];
 ```
