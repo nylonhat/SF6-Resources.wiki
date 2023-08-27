@@ -9,11 +9,11 @@ flowchart LR;
   odlegs --> |counter hit| lkcombo[st.LK xx LK SBK];
   stlp --> |gap| crmk[cr.MK];
   crmk --> |st.LP counter hit <br/> confirm|mksbk2[MK SBK];
-  crmk --> hpfb[HP FB];
+  crmk --> hpfb[HP/OD FB];
   crmk --> dr[xx drive rush <br/> take another turn]
   blocked --> |gap| crmp[cr.MP] --> spacetrap[space trap];
   crmp --> dr[xx drive rush cancel <br/> take another turn];
   crmp --> |cr.LP counter hit <br/> confirm| mksbk[MK SBK];
-  crmp --> |if charged| exfb[OD FB];
+  crmp --> |if charged| exfb[HP/OD FB];
   blocked --> |gap| walk[walk up <br/> /take another turn];
 ```
