@@ -106,17 +106,17 @@ _Coverage:_ Similar to blocking. Additionally covers high/low mixups and potenti
 
 
 ### Invincible reversal
-_Description:_ Moves that are invincible to at least throws and strikes from frame 1. They can be baited and heavily punished if the attacker does not commit to pressuring immediately. The treat of an invincible reversal leads to the attacker delaying their offense; in turn allowing you more options to use on defence. Hence it is important to show that you are willing to occasionally choose this option. Invincible reversals always cost some type of resource and may not always be available to use.
+_Description:_ Moves that are invincible to at least throws and strikes from frame 1. They can be baited and heavily punished if the attacker does not commit to pressuring immediately. The treat of an invincible reversal leads to the attacker delaying their offense; in turn allowing you more options to use on defence. Hence it is important to show that you are willing to occasionally choose this option. Invincible reversals always cost some type of resource and may not always be available to use. In SF6, many invincible reversals are vulnerable to safe jump setups. 
 
 _Coverage:_ The only way to punish both a meaty throw and meaty strike.
 
-`OD Tensho`
+`OD Tensho` Fully invincible and costs 2 drive gauge bar. 
 
-`SA1` 
+`SA1` Strike and throw invincible, costs 1 Super gauge. Still vulnerable to a projectile meaty.
 
-`SA2`
+`SA2` Fully invincible and costs 2 Super gauge. Has slow (11F) startup; meaning attacker can potentially use a meaty light and still recover in time to block and punish. 
 
-`SA3/CA`
+`SA3/CA` Fully invincible and costs 3 Super gauge.
 
 
 ### Delay Tech
