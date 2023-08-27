@@ -178,7 +178,9 @@ _Coverage:_ A high risk/ high reward option to beat shimmy and delayed strikes. 
 
 
 ### Wake up Jab
-_Description:_ Press your fastest normal (4 frame jab). Normally if the attacker can truly threaten a meaty throw, wake up jab is very risky and covers very few options. However, it is very important to challenge fake oki: when the attacker's setup isn't actually at least +2. Also note, even when the opponent is +1, a 4 frame jab will beat a throw from the attacker. This means that instead of trying to tech the throw, you can challenge it with a jab instead. 
+_Description:_ Press your fastest normal (4 frame jab). Normally if the attacker can truly threaten a meaty throw, wake up jab is very risky and covers very few options. However, it is very important to challenge fake oki: when the attacker's setup isn't actually at least +2 in frame advantage. Also note, even when the opponent is +1, a 4 frame jab will beat a throw from the attacker. This means that instead of trying to tech a throw, you can challenge it with a jab instead. 
+
+Lower skilled opponents may mess-up and mistime their meaties often, and so wake up jab may be a tempting option. However against stronger players, it is better to use other defensive options.
 
 _Coverage:_ Challenging fake oki.
 
