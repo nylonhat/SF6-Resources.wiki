@@ -10,7 +10,7 @@ _Description:_ Timing a throw to connect before the defender’s fastest normal 
 
 `vs Parry:` Throws deal more damage on a parrying opponent(2040 dmg vs normal 1200 dmg).
 
-`Forward vs Back Throw:`
+`Forward vs Back Throw:` It is generally best to choose the throw that puts the opponent closer to the corner. 
 
 _Coverage:_ Only option that covers both a blocking and parrying opponent.
 
@@ -81,7 +81,7 @@ _Description:_ Hold down back to block all strikes except overheads. Hold back t
 
 _Coverage:_ Almost everything except throws and true high/low mixups.
 
-`Crouch vs Back Block` In general crouch blocking is safer and allows Chun to maintain down charge. However, back blocking defends against meaty overhead setups and allows you to walk back out of delayed offense. 
+`Crouch vs Back Block` In general crouch blocking is safer and allows Chun to maintain down charge. However, back blocking defends against meaty overhead setups and allows you to walk back out of delayed offense. If the attacker's oki leaves them only just in throw range, you may also be able to walk back out, leading to a reverse shimmy. 
 
 `Drive Impact` Blocking DI near the corner will lead to a wall splat or stun combo for you opponent. It is very important to react and punish with your own DI. 
 
@@ -126,21 +126,25 @@ _Coverage:_ Delay Tech generally covers fewer options than an invincible reversa
 
 
 ### Walk forward Throw
-_Description:_
+_Description:_ Walk forward for 4-10 frames of your wakeup, then press throw. The timing is very similar to delay teching expect you are walking forward instead of blocking. The aim is to walk forward enough to stay in throw range of an attacker walking back to shimmy you, and still being able to tech a meaty throw. You can choose to back throw when cornered to potentially put the attacker in the corner. 
 
-_Coverage:_ 
+_Coverage:_ Only option to cover both a meaty throw and a shimmy.
 
 
 ### Wake up Throw
-_Description:_
+_Description:_ Press throw immediately on wakeup to tech a throw. In cases where the opponent can't actually walk back in time to shimmy you, wake up throw becomes a viable alternative to a walk forward throw. Wake up throw will also be fast enough to catch opponents delaying their offense to bait your invincible reversal or delay tech. 
 
-_Coverage:_ 
+_Coverage:_ Covers meaty throws and delayed attacks. Can also catch a non-true shimmy.
 
 
 ### Delay Jab
-_Description:_
+_Description:_ Block for at least 4 frames, then press your fastest normal(4 frame jab). The aim is to block for just long enough to block a meaty strike and then retaliate as fast a possible. By keeping your delay jab timing short, and your delay tech timing long, it makes it very difficult for the attacker to find a good timing for their own delayed strike that can beat both. Delay jab becomes a stronger option in situations where the attacker actually need to walk forward to actually throw you (usually after a blocked sequence rather than on wakeup).
 
-_Coverage:_ 
+_Coverage:_ A tight delay jab can beat slower delayed offence and cover a meaty strike.
+
+`st.LP, st.MP ...` Links without counterhit.
+
+`cr.LP, cr.MP ...` Requires counterhit but stays crouching and maintains charge.
 
 
 ### Throw counter
