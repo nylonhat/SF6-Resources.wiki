@@ -190,7 +190,7 @@ _Coverage:_ Evades meaty throw and delayed light attacks midscreen. May punish m
 ### Wake up Low
 _Description:_ Wake up with a fast, long range low attack; 6-8F startup. It needs to be fast in order to catch a shimmy before the attacker blocks. The timing may also beat an offensive delayed strike. 
 
-_Coverage:_ A high risk/ high reward option to beat shimmy and delayed strikes. Other options can cover the same things with less risk.
+_Coverage:_ An option in the corner to beat shimmy and delayed strikes. Other options can cover the same things with less risk when midscreen.
 
 `cr.MK xx DRC ...` Confirmable low attack option.
 
