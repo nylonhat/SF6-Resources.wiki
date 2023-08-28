@@ -50,7 +50,7 @@ _Description:_ Block for at least 6 frames to bait invincible reversals and then
 
 _Coverage:_ Only option that beats both an invincible reversal and walk forward throw from defender.
 
-`Delayed st.LP, st.MP...` Most rewarding sequence on hit but has a gap on block. Committing to st.MP can be punished if opponent moves back enough. 
+`Delayed st.LP, st.MP...` Most rewarding sequence on hit but has a gap on block. Committing to st.MP can be punished if opponent moves back enough. Can clip airborne defensive options, leading to forced knockdown state.
 
 `Delayed cr.LK/cr.LP > cr.LP ...` Low commitment but also less rewarding.
 
