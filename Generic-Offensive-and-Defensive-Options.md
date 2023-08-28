@@ -180,7 +180,7 @@ _Coverage:_ Evades meaty throw and most delayed attacks. Option to punish comman
 
 
 ### Backdash
-_Description:_ Backdash grants you throw invincibility to allow escaping a meaty throw. In the corner against a meaty throw, a backdash will at least flip the situation; allowing you to become the attacker. If you have a fast backdash and the opponent's meaty throw isn't done early enough, you can actually get a punish. In SF6, backdash doesn't but you airborne, meaning the attacker can get better grounded punishes on you. Backdash is a good option against command grabs, since they can't be teched and long recoveries.
+_Description:_ Backdash grants you throw invincibility to allow escaping a meaty throw. In the corner against a meaty throw, a backdash will at least flip the situation; allowing you to become the attacker. If you have a fast backdash and the opponent's meaty throw isn't done early enough, you can actually get a punish. In SF6, backdash doesn't but you airborne, meaning the attacker can get better grounded punishes on you. Backdash is a good option against command grabs, since they can't be teched and have long recoveries.
 
 _Coverage:_ Evades meaty throw and delayed light attacks midscreen. May punish meaty throw when cornered. Option to punish command grabs.
 
