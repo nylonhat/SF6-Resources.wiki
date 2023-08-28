@@ -2,7 +2,7 @@ This resource is meant to help players who are unsure what options they have to 
 
 SF6, like Rock Paper Scissors, are games where no one option strictly beats all other options. This means that a good offense/defense is one that uses a mix of options that take into account the opponent’s options, as well as their relative risk and reward [<sup>1</sup>](#references).
 
-Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is at least +2 in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for many more options but those will not be mentioned here.
+Below is a description of generic offensive and defensive options after knockdown oki, or more generally, when the attacker is at least +2 in frame advantage and in throw range of the opponent. Most of these options are transferable to other characters and not only for Chun Li. Having specific setups allows for more options but those won't be covered in detail here.
 
 ## Offensive Options
 ### Meaty throw
