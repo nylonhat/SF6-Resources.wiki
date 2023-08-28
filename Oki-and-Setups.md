@@ -1,16 +1,10 @@
 ## Manual timing SBK oki
 ```
+Oki possible for all SBKs
+
 ... MK SBK, dash, walk 8-10F
   - +2 ... +4 oki options
 ```
-
-## MK SBK setups
-```
-... MK SBK, dash, DR > cr.LK
-  - +3 on block oki
-  - 
-``` 
-
 
 
 ## Safe jump setup (corner)
@@ -19,13 +13,15 @@
 ```
 
 
-## HK Tensho setup (corner)
+## Stance oki setup (corner)
 
 ```
+Works for oki KD +34...+37
+
 ... HK Tensho, ss(enter stance) 
   - ss.HP
   - xx ss(cancel stance) 
-    - +2 ... +4 oki options
+    - +2...+5 oki options
 ```
 
 
