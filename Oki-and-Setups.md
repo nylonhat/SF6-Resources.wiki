@@ -1,6 +1,5 @@
 ## SBK oki (manual timing)
 
-Oki possible for all SBKs everywhere.
 ```
 ... MK SBK, dash, walk 8-10F
   - +2...+4 oki options
