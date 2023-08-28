@@ -5,7 +5,7 @@ Oki possible for all SBKs everywhere.
 ... MK SBK, dash, walk 8-10F
   - +2...+4 oki options
 ```
-It is usually more efficient to spend an extra drive gauge bar during a combo to end in SBK oki, rather than ending in HK Tensho and then drive rushing to get oki.
+It is usually more efficient to spend an extra drive gauge bar during a combo and end in SBK oki, rather than ending in HK Tensho and then drive rushing to get oki.
 
 ## Safe jump setup (corner)
 ```
