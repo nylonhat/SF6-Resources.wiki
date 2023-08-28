@@ -34,3 +34,4 @@ Works for oki KD +34...+37
 
 ## Meaty fireball setup (corner)
 
+TODO
