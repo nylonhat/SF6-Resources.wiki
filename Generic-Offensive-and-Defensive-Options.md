@@ -18,6 +18,8 @@ _Coverage:_ Only option that covers both a blocking and parrying opponent.
 ### Meaty Strike (Meaty)
 _Description:_ Timing a strike to connect before the defender’s fastest normal (4 frame jab) connects;  or before certain special moves gain defensive properties. A meaty strike can be hit on the 1st, 2nd or 3rd frame of the opponent’s wakeup and still beat a 4 frame jab, but may need to be timed to hit on the 1st or 2nd frame to beat certain special moves (eg. JP’s regular counter, Manon’s OD Spin Grab). A good meaty strike should also allow you to beat a wake-up drive impact.
 
+`Block pressure` Strikes deal drive gauge damage to the defender on block. Your offence is not necessarily over if your meaty is blocked. [[For more info]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
+
 _Coverage:_ Beats virtually all of defender's options expect for block, parry and invincible reversals.
 
 `st.MP` Chun's most versatile normal for meaty. 
@@ -34,7 +36,6 @@ With specific [setups](https://github.com/nylonhat/SF6-Resources/wiki/Oki-and-Se
 
 `Meaty safe jump attacks`(`j.HK`, `j.LP`, `stomp`) to beat many invincible reversals.
 
-`Block pressure` Strikes deal drive gauge damage to the defender on block. Your offence is not necessarily over if your meaty is blocked. [[For more info]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
 
 ### Shimmy
 _Description:_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
