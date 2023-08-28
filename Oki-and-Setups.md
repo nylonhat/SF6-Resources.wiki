@@ -10,6 +10,7 @@ It is usually more efficient to spend an extra drive gauge bar during a combo an
 ## Safe jump setup (corner)
 ```
 ... ss.HK ^ stomp, delay stomp, j.HP > j.HP
+  - j.HK
 ```
 
 
