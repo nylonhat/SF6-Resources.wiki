@@ -1,5 +1,8 @@
 ## Manual timing SBK oki
-`... MK SBK, dash, walk 8-10F`
+```
+... MK SBK, dash, walk 8-10F
+  - +2 ... +4 oki options
+```
 
 ## MK SBK setups
 `... MK SBK, dash, DR > cr.LK` 
