@@ -9,10 +9,11 @@ It is usually more efficient to spend an extra drive gauge bar during a combo an
 
 ## Safe jump setup (corner)
 There are 4 main timings for the setup; determined by how much you delay the second stomp. Test the timing by jumping forward without pressing a button and look at the frame meter data.
-Timing 1 (+45): Short delay of 2nd stomp (~34F). 2nd stomp hits at apex of opponent's arc.
-Timing 2 (+46): Moderate delay of 2nd stomp (~38F). 2nd stomp hits just as opponent begins falling back down.
-Timing 3 (+47): Long delay of 2nd stomp (~43F). 2nd hits while opponent is mid falling.
-Timing 4 (+48) Longest possible delay of 2nd stomp (~47F). 2nd stomp hits opponent low to the ground.
+
+* Timing 1 (+45): Short delay of 2nd stomp (~34F). 2nd stomp hits at apex of opponent's arc.
+* Timing 2 (+46): Moderate delay of 2nd stomp (~38F). 2nd stomp hits just as opponent begins falling back down.
+* Timing 3 (+47): Long delay of 2nd stomp (~43F). 2nd hits while opponent is mid falling.
+* Timing 4 (+48) Longest possible delay of 2nd stomp (~47F). 2nd stomp hits opponent low to the ground.
 
 ... ss.HK ^ stomp, delay stomp, j.HP > j.HP, land, forward jump
   - j.HK (+11 on block)
