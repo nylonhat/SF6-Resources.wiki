@@ -27,7 +27,7 @@ Only Timings 1 and 2 allow the follow up jump in attacks to connect.
 ... ss.HK ^ stomp, delay stomp, j.HP > j.HP, land, forward jump
   - j.HK (+11 on block)
   - stomp (+6 on block)
-  - j.LP (+6 on block)
+  - j.LP (+6 on block): Use against E.Honda OD Headbutt 
 ```
 
 
@@ -51,9 +51,9 @@ Works for oki KD +34...+37
 ```
 
 ## Meaty fireball setup (corner)
-Same initial setup as safe jump (Timings 1 and 2).
+Same initial setup as safe jump (Aim for Timings 1 or 2).
 
 ```
 ... ss.HK ^ stomp, delay stomp, j.HP > j.HP, land, f.MP(whiff), MP FB
-  - +3...+4 oki
+  - +3...+4 on block 
 ```
