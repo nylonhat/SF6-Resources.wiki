@@ -53,7 +53,7 @@ _Coverage:_ Only option that beats both an invincible reversal and walk forward 
 `Delayed cr.LK/cr.LP > cr.LP ...` Low commitment but also less rewarding.
 
 ### Throw Bait
-_Description:_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw.
+_Description:_ Using a move with throw invincibility to punish a throw attempt. Throw baits usually cover fewer options than a shimmy, but can be used in scenarios where you can’t shimmy a wake up throw. An ideal throw bait is throw invincible by frame 7, not punishable on block and converts to a combo.
 
 _Coverage:_ Ideally all tech timings from defender.
 
