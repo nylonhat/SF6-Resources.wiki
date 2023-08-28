@@ -18,10 +18,10 @@ There are 4 main timings for the setup; determined by how much you delay the sec
 
 * `Timing 1 (+45)`: Short delay of 2nd stomp (~34F). 2nd stomp hits at apex of opponent's arc.
 * `Timing 2 (+46)`: Moderate delay of 2nd stomp (~38F). 2nd stomp hits just as opponent begins falling back down.
-* `Timing 3 (+47)`: Long delay of 2nd stomp (~43F). 2nd stomp hits while opponent is mid falling.
+* `Timing 3 (+47)`: Long delay of 2nd stomp (~43F). 2nd stomp hits while opponent is mid fall.
 * `Timing 4 (+48)` Longest possible delay of 2nd stomp (~47F). 2nd stomp hits opponent low to the ground.
 
-**Only Timings 1 and 2** allow the follow up jump in attacks to connect.
+Only Timings 1 and 2 allow the follow up jump in attacks to connect.
 
 ```
 ... ss.HK ^ stomp, delay stomp, j.HP > j.HP, land, forward jump
@@ -51,7 +51,7 @@ Works for oki KD +34...+37
 ```
 
 ## Meaty fireball setup (corner)
-Same initial setup as safe jump. Timings 1 and 2.
+Same initial setup as safe jump (Timings 1 and 2).
 
 ```
 ... ss.HK ^ stomp, delay stomp, j.HP > j.HP, land, f.MP(whiff), MP FB
