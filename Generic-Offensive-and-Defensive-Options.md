@@ -20,11 +20,17 @@ _Description:_ Timing a strike to connect before the defender’s fastest normal
 
 _Coverage:_ Beats virtually all of defender's options expect for block, parry and invincible reversals.
 
-`st.MP` Chun's most versatile normal for pressure. 
+`st.MP` Chun's most versatile normal for meaty. 
 
 `cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
 
-With specific setups you can also get: meaty overheads(`df.HP`, `ss.HP`) and meaty projectiles(`Kikoken`).
+`cr.LP/st.LP` Lowest recovery frames. Useful against slow startup reversals.
+
+With specific setups you can also get: `Meaty overheads`(`df.HP`, `ss.HP`) to mixup a blocking opponent.
+
+`Meaty projectiles`(`Kikoken`) to beat Level 1 Supers.
+
+`Meaty safe jump attacks`(`j.HK`, `j.LP`, `stomp`) to beat many OD reversals.
 
 Strikes deal drive gauge damage to the defender on block. Your offence is not necessarily over if your meaty is blocked. [[For more info]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
 
