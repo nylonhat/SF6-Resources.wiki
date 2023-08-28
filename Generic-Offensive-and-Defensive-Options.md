@@ -24,6 +24,8 @@ _Coverage:_ Beats virtually all of defender's options expect for block, parry an
 
 `cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
 
+With specific setups you can also get: meaty overhead(df.HP, ss.HP) and meaty projectile(Kikoken).
+
 Strikes deal drive gauge damage to the defender on block. Your offence is not necessarily over if your meaty is blocked. [[For more info]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
 
 ### Shimmy
@@ -86,6 +88,8 @@ _Coverage:_ Almost everything except throws and true high/low mixups.
 `Crouch vs Back Block` In general crouch blocking is safer and allows Chun to maintain down charge. However, back blocking defends against meaty overhead setups and allows you to walk back out of delayed offense. If the attacker's oki leaves them only just in throw range, you may also be able to walk back out, leading to a reverse shimmy. 
 
 `Drive Gauge` In SF6, blocking does have a slight extra downside in that you lose drive gauge meter. Block too much and you limit your resources for invincible reversals, drive reversal; eventually going into burnout.
+
+`Fuzzy guard` Alternating your blocking direction in a specific sequence to block a loose high/low or left/right mixup. For example, blocking back initially against a safe jump attack, then immediately crouch blocking against the empty low.
 
 `Drive Impact` Blocking DI near the corner will lead to a wall splat or stun combo for you opponent. It is very important to react and punish with your own DI. 
 
