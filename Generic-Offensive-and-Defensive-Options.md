@@ -34,7 +34,7 @@ With specific [setups](https://github.com/nylonhat/SF6-Resources/wiki/Oki-and-Se
 
 `Meaty safe jump attacks`(`j.HK`, `j.LP`, `stomp`) to beat many invincible reversals.
 
-Strikes deal drive gauge damage to the defender on block. Your offence is not necessarily over if your meaty is blocked. [[For more info]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
+`Block pressure` Strikes deal drive gauge damage to the defender on block. Your offence is not necessarily over if your meaty is blocked. [[For more info]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
 
 ### Shimmy
 _Description:_ Walking back out of the opponent’s throw range in order to punish their whiffed throw. Walking back also has the added bonus of blocking attacks (notably invincible reversals), but is still susceptible to low attacks.
