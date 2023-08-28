@@ -8,7 +8,7 @@ Below is a description of generic offensive and defensive options after knockdow
 ### Meaty throw
 _Description:_ Timing a throw to connect before the defender’s fastest normal (4 frame jab) connects. Press throw when `+2 … +5` on a knockdowned opponent, or when `+2 … +4` on block/hit. Throwing too early or with too much frame advantage will make the throw whiff due to the defender’s initial throw invincibility. Throw too late and the opponent will hit you first.
 
-`vs Parry:` Throws deal more damage on a parrying opponent(2040 dmg vs normal 1200 dmg).
+`Vs Parry:` Throws deal more damage on a parrying opponent (2040 vs normal 1200 dmg).
 
 `Forward vs Back Throw:` It is generally best to choose the throw that puts the opponent closer to the corner. 
 
@@ -63,7 +63,9 @@ _Coverage:_ Ideally all tech timings from defender.
 
 `Instant Air Legs(IAL)` Perform LK Air Legs as close to the ground as possible after a forward or neutral jump. Whiffs on crouching opponents and can be heavily punished.
 
-`MK/HK Hazanshu` Hops over and is punishable if the opponent crouch blocks midscreen, but is safe on block in the corner.   
+`MK/HK Hazanshu` Hops over and is punishable if the opponent crouch blocks midscreen, but is safe on block in the corner. Leads to more damage.
+
+`OD Hazanshu` Can also beat many projectile based Level 1 Super Arts.
 
 `f.HK` Punishable on block even if stance cancelled. Can't convert a hit if opponent delay techs very late. Only gains throw invincibility from frame 8, meaning it won't work in +2 situations. Many of these downsides can be mitigated if f.HK is done from a drive rush.
 
