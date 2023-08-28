@@ -26,7 +26,9 @@ _Coverage:_ Beats virtually all of defender's options expect for block, parry an
 
 `cr.LP/st.LP` Lowest recovery frames. Useful against slow startup reversals.
 
-With specific setups you can also get: `Meaty overheads`(`df.HP`, `ss.HP`) to mixup a blocking opponent.
+With specific setups you can also get:
+
+`Meaty overheads`(`df.HP`, `ss.HP`) to mixup a blocking opponent.
 
 `Meaty projectiles`(`Kikoken`) to beat Level 1 Supers.
 
