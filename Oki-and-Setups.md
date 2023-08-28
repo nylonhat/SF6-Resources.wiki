@@ -1,4 +1,4 @@
-## Manual timing SBK oki
+## SBK oki (manual timing)
 
 Oki possible for all SBKs everywhere.
 ```
