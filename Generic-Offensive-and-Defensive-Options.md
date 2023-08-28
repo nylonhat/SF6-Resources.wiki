@@ -24,7 +24,7 @@ _Coverage:_ Beats virtually all of defender's options expect for block, parry an
 
 `cr.LK` Low meaty option to also cover opponent walking back. Less rewarding than st.MP but may be necessary in `+2` situations to beat certain special moves.
 
-With specific setups you can also get: meaty overhead(df.HP, ss.HP) and meaty projectile(Kikoken).
+With specific setups you can also get: meaty overheads(`df.HP`, `ss.HP`) and meaty projectiles(`Kikoken`).
 
 Strikes deal drive gauge damage to the defender on block. Your offence is not necessarily over if your meaty is blocked. [[For more info]](https://github.com/nylonhat/SF6-Resources/wiki/Block-String-Pressure-Flowchart) 
 
