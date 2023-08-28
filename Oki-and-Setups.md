@@ -7,6 +7,8 @@
 ## MK SBK setups
 ```
 ... MK SBK, dash, DR > cr.LK
+  - +3 on block oki
+  - 
 ``` 
 
 
@@ -26,10 +28,6 @@
     - +2 ... +4 oki options
 ```
 
-## f.HK air reset setup (corner)
-```
-... OD SBK, DR > cr.LP, f.HK
-```
 
 ## SA2 Left/Right air reset
 ```
