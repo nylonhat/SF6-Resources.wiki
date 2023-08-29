@@ -35,7 +35,7 @@ Only Timings 1 and 2 allow the follow up jump in attacks to connect.
 Works for oki +34...+37.
 ```
 ... HK Tensho, ss(enter stance) 
-  - ss.HP
+  - xx ss.HP
   - xx ss(cancel stance) 
     - +2...+5 oki options
 ```
