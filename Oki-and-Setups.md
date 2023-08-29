@@ -32,9 +32,8 @@ Only Timings 1 and 2 allow the follow up jump in attacks to connect.
 
 ## Stance oki setup (corner)
 
+Works for oki +34...+37.
 ```
-Works for oki KD +34...+37
-
 ... HK Tensho, ss(enter stance) 
   - ss.HP
   - xx ss(cancel stance) 
@@ -42,7 +41,7 @@ Works for oki KD +34...+37
 ```
 
 
-## SA2 Left/Right air reset
+## SA2 left/right air reset
 ```
 ... (Grounded) SA2 ^ j.MK, land, dash
   - walk forward > cross under
