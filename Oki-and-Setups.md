@@ -13,7 +13,7 @@ It is usually more efficient to spend an extra drive gauge bar during a combo an
 
 _Execution:_ Land the 1st stomp as soon as possible after the launcher jump cancel. Delay the 2nd stomp. Immediately press both j.HP as fast as possible. 
 
-There are 4 main timings for the setup; determined by how much you delay the second stomp. Test the timing by jumping forward without pressing a button and look at the frame meter data. You can also use the input history display to see how long you delayed the 2nd stomp.
+There are 4 main timings for the setup; determined by how much you delay the second stomp. Test the timing by landing after the j.HPs and look at the frame meter data. You can also use the input history display to see how long you delayed the 2nd stomp.
 
 * `Timing 1 (+45)`: Short delay of 2nd stomp (~34F). 2nd stomp hits at apex of opponent's arc.
 * `Timing 2 (+46)`: Moderate delay of 2nd stomp (~38F). 2nd stomp hits just as opponent begins falling back down.
