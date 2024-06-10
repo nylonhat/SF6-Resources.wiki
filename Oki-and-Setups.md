@@ -6,6 +6,12 @@
 ```
 It is usually more efficient to spend an extra drive gauge bar during a combo and end in SBK oki, rather than ending in HK Tensho and then drive rushing to get oki.
 
+## SBK oki (Drive Rush Overhead)
+```
+... MK SBK, DR > Overhead, b.HP xx ss.LK xx MK SBK
+... MK SBK, DR > Block ... +8 oki
+```
+
 ## Safe jump setup (corner)
 ```
 ... ss.HK ^ stomp, delay stomp, j.HP > j.HP, land, forward jump
