@@ -1,7 +1,7 @@
 ## SBK oki (manual timing)
 
 ```
-... MK SBK, dash, walk 8-10F
+... MK/HK SBK, dash, walk 8-10F
   - +2...+4 oki options
 ```
 It is usually more efficient to spend an extra drive gauge bar during a combo and end in SBK oki, rather than ending in HK Tensho and then drive rushing to get oki.
@@ -10,6 +10,8 @@ It is usually more efficient to spend an extra drive gauge bar during a combo an
 ```
 ... MK SBK, DR > Overhead, b.HP xx ss.LK xx MK SBK
 ... MK SBK, DR > Block ... +8 oki
+
+... HK SBK, meaty HK Hazanshu (+1 on block; gimmicky)
 ```
 
 ## Safe jump setup (corner)
