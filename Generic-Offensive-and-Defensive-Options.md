@@ -120,6 +120,8 @@ _Description:_ Parrying is very similar to simply blocking, with some notable di
 `Perfect Parry:` Timing a parry(button press) within 2 frames of a strike connecting will lead to a perfect parry; allowing for a punish when you would otherwise not. The punish you can get varies with the move you perfect parried. You can try to press parry exactly on the 1st frame of you wakeup 
 to perfect parry the attackers meaty strike, but your success is heavily influenced by the opponent's timing.
 
+`Perfect Parry > DR:` You can fish for a perfect parry on wakeup, but if your opponent does nothing (for example if they try to shimmy), you drive rush and possibly start your offence. (Input: forward, neutral, forward + parry)
+
 _Coverage:_ Similar to blocking. Additionally covers high/low mixups and potentially punishes meaty strikes. 
 
 
